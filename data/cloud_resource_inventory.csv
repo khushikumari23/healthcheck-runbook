@@ -1,0 +1,6 @@
+resource_id,resource_name,platform,resource_type,environment,owner,status,support_note
+AZ-VM-001,app-vm-dev,Azure,Virtual Machine,Dev,App Support,Running,Check VM access and network rules
+AZ-SQL-001,app-sql-db,Azure,SQL Database,Dev,DB Support,Accessible,Verify firewall allowed IP
+AWS-EC2-001,support-lab-ec2,AWS,Compute Instance,Lab,Cloud Support,Running,Validate security group and SSH access
+VMW-001,windows-support-lab,VMware Workstation,Local VM,Lab,Student,Running,Check NAT/bridged network mode
+ACS-001,cloudstack-test-vm,Apache CloudStack,Virtual Machine,Lab,Student,Stopped,Start VM and verify console access
